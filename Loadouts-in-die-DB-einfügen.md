@@ -18,7 +18,7 @@ Felder vom Typ 1 werden grundsätzlich nur mit dem Klassennamen befüllt, also z
 
 Felder vom Typ 2 werden grundsätzlich nur mit dem Klassennamen und einem `;` am Ende aufgelistet. Mehrere Klassennamen einfach hintereinander wegschreiben, ohne Leerzeichen. Immer an das letzte Item dann ein `;` anfügen. Auch bei nur einem Item erwartet das Eingabe-Formular ein `;`.
 
-Felder vom Typ 3 werden grundsätzlich mit dem Klassennamen, gefolgt von einem `:`, der Anzahl der Items und einem abschließenden `;` eingetragen. Auch hier können beliebig viele Items hintereinanderweg aufgelistet werden. Alle Einträge müssen aber mit `;`abgeschlossen werden.
+Felder vom Typ 3 werden grundsätzlich mit dem Klassennamen, gefolgt von einem `~`, der Anzahl der Items und einem abschließenden `;` eingetragen. Auch hier können beliebig viele Items hintereinanderweg aufgelistet werden. Alle Einträge müssen aber mit `;`abgeschlossen werden.
 
 Eigene Loadouts:
 
